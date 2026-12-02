@@ -1,0 +1,93 @@
+{
+  "metrics": {
+    "before": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.831937836785707,
+      "context_precision": 0.6944444444444444,
+      "context_recall": 1.0
+    },
+    "after": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 1.0,
+      "context_recall": 1.0
+    }
+  },
+  "answers": {
+    "simple_01": {
+      "question": "How many casual leaves per year?",
+      "before": "Employees receive 12 casual leaves per year. [Source: employee_handbook.pdf, Page 1] Casual leave requests should be submitted to the manager before the leave begins. [Source: employee_handbook.pdf, Page 1]",
+      "after": "Employees receive 12 casual leaves per year. [Source: employee_handbook.pdf, Page 1]"
+    },
+    "simple_02": {
+      "question": "How many earned leave days annually?",
+      "before": "Full-time employees receive 18 days of earned leave annually. [Source: employee_handbook.pdf, Page 2] Earned leave can be carried forward up to 30 days. [Source: employee_handbook.pdf, Page 2]",
+      "after": "Full-time employees receive 18 days of earned leave annually. [Source: employee_handbook.pdf, Page 2]"
+    },
+    "simple_03": {
+      "question": "How many public holidays each year?",
+      "before": "The company observes 10 public holidays each calendar year. [Source: benefits.pdf, Page 1] The holiday calendar is published in January. [Source: benefits.pdf, Page 1]",
+      "after": "The company observes 10 public holidays each calendar year. [Source: benefits.pdf, Page 1]"
+    },
+    "simple_04": {
+      "question": "When should travel expenses be submitted?",
+      "before": "Business travel expenses must be submitted within 30 days with itemized receipts. [Source: expense_policy.pdf, Page 1]",
+      "after": "Business travel expenses must be submitted within 30 days with itemized receipts. [Source: expense_policy.pdf, Page 1]"
+    },
+    "simple_05": {
+      "question": "How much are meals reimbursed per day during business travel?",
+      "before": "Meals during approved business travel are reimbursed up to 1500 rupees per day. [Source: expense_policy.pdf, Page 2]",
+      "after": "Meals during approved business travel are reimbursed up to 1500 rupees per day. [Source: expense_policy.pdf, Page 2]"
+    },
+    "simple_06": {
+      "question": "What are the core collaboration hours?",
+      "before": "The standard work week is Monday through Friday. [Source: workplace.pdf, Page 1] Core collaboration hours are 10 AM to 4 PM local time. [Source: workplace.pdf, Page 1]",
+      "after": "Core collaboration hours are 10 AM to 4 PM local time. [Source: workplace.pdf, Page 1]"
+    },
+    "simple_07": {
+      "question": "When can eligible employees enroll in health insurance?",
+      "before": "Eligible employees may enroll in the group health insurance plan from their first day of employment. [Source: benefits.pdf, Page 2]",
+      "after": "Eligible employees may enroll in the group health insurance plan from their first day of employment. [Source: benefits.pdf, Page 2]"
+    },
+    "simple_08": {
+      "question": "What equipment do new employees receive?",
+      "before": "New employees receive a company laptop and may request an external monitor from IT. [Source: equipment.pdf, Page 1]",
+      "after": "New employees receive a company laptop and may request an external monitor from IT. [Source: equipment.pdf, Page 1]"
+    },
+    "multi_01": {
+      "question": "How many casual leaves and when do eligible employees start health insurance?",
+      "before": "Eligible employees may enroll in the group health insurance plan from their first day of employment. [Source: benefits.pdf, Page 2]",
+      "after": "Employees receive 12 casual leaves per year. [Source: employee_handbook.pdf, Page 1] Eligible employees may enroll in the group health insurance plan from their first day of employment. [Source: benefits.pdf, Page 2]"
+    },
+    "multi_02": {
+      "question": "How long to submit business travel expenses and what is meal reimbursement per day?",
+      "before": "Meals during approved business travel are reimbursed up to 1500 rupees per day. [Source: expense_policy.pdf, Page 2]",
+      "after": "Business travel expenses must be submitted within 30 days with itemized receipts. [Source: expense_policy.pdf, Page 1] Meals during approved business travel are reimbursed up to 1500 rupees per day. [Source: expense_policy.pdf, Page 2]"
+    },
+    "multi_03": {
+      "question": "Which weekdays are the work week and what equipment do new employees receive?",
+      "before": "The standard work week is Monday through Friday. [Source: workplace.pdf, Page 1] Core collaboration hours are 10 AM to 4 PM local time. [Source: workplace.pdf, Page 1]",
+      "after": "The standard work week is Monday through Friday. [Source: workplace.pdf, Page 1] New employees receive a company laptop and may request an external monitor from IT. [Source: equipment.pdf, Page 1]"
+    },
+    "multi_04": {
+      "question": "How many earned leave days and how many public holidays are observed?",
+      "before": "Full-time employees receive 18 days of earned leave annually. [Source: employee_handbook.pdf, Page 2] Earned leave can be carried forward up to 30 days. [Source: employee_handbook.pdf, Page 2]",
+      "after": "Full-time employees receive 18 days of earned leave annually. [Source: employee_handbook.pdf, Page 2] The company observes 10 public holidays each calendar year. [Source: benefits.pdf, Page 1]"
+    },
+    "unanswerable_01": {
+      "question": "Who won the world cup?",
+      "before": "I don't have information on that.",
+      "after": "I don't have information on that."
+    },
+    "unanswerable_02": {
+      "question": "What is the office Wi-Fi password?",
+      "before": "I don't have information on that.",
+      "after": "I don't have information on that."
+    },
+    "unanswerable_03": {
+      "question": "How many pets are allowed in the office?",
+      "before": "I don't have information on that.",
+      "after": "I don't have information on that."
+    }
+  }
+}
